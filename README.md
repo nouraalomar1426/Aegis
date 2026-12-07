@@ -58,7 +58,7 @@ content authenticity.
 - Software Engineering Ethics
 - Software Process Model
 - Software Requirements Specification (SRS)
-- Software Design Description (SDD)
+- Software Design Document (SDD)
 - System Architecture and UML Diagrams
 - Final Project Presentation
 
