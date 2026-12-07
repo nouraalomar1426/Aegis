@@ -47,7 +47,7 @@ content authenticity.
 | [Meetings](./Meetings) | Documentation of four team meetings |
 | [Ethics](./Ethics) | Software engineering ethical considerations |
 | [SRS](./SRS) | Software requirements specification |
-| [SDD](./SDD) | Software design description |
+| [SDD](./SDD) | Software Design Document |
 | [Diagrams](./Diagrams) | System architecture and UML diagrams |
 | [Presentation](./Presentation) | Project presentation materials |
 
