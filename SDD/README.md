@@ -1,40 +1,40 @@
-# Software Design Description (SDD)
+# Software Design Document (SDD)
 
-This folder contains the software design
-documentation for the Aegis project.
+This folder contains the software design documentation for the Aegis project.
 
 ## Contents
 
+- Introduction and System Overview
 - Software Process Model and Justification
-- System Architecture
+- System Architecture and Description
 - Activity Diagram
 - Sequence Diagram
 - State Diagram
-- Complete Class Diagram
-- Final SDD Document
+- Class Diagram
+- Team Members' Contributions
 
 ## Responsibilities
 
-### Member 3 - Software Designer A
+### Norah Alomar - Software Designer A
 
 - Software Process Model and Justification
-- System Architecture Design
-- Activity Diagram
-- Deepfake Detection Module Design
-- Class Diagram Contribution
+- System Architecture Design and Description
+- Activity Diagram and Description
+- Class Diagram Contribution (Media Analysis and Deepfake Detection)
+- SDD Documentation
 
-### Member 4 - Software Designer B
+### Seba Aleidan - Software Designer B
 
-- Sequence Diagram
-- State Diagram
-- Browser Extension, Backend, and Ledger Design
-- Class Diagram Contribution
+- Sequence Diagram and Description
+- State Diagram and Description
+- Class Diagram Contribution (Browser Extension, Backend, and Cryptographic Ledger)
+- Class Diagram Integration
+- SDD Documentation
 
 ## Collaboration
 
-Both members are responsible for ensuring
-consistency between the system architecture,
-UML diagrams, and software requirements.
+Both members are responsible for maintaining consistency between the software requirements, system architecture, and UML diagrams.
 
-Both members will review and combine their
-work into the final SDD document.
+The contributions are combined into a single Software Design Document.
+
+Original editable diagrams and exported images are available in the [Diagrams](../Diagrams) folder.
