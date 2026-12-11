@@ -53,7 +53,7 @@ Client-Server Architecture
 |---|---|---|
 | Member 1 | Ashkinaz Almushayti | Requirements Engineer A |
 | Member 2 | Reema Alkhowailed | Requirements Engineer B |
-| Member 3 | Norah Alomar | Software Designer A & GitHub Repository Manager |
+| Member 3 | Norah Alomar | Software Designer A |
 | Member 4 | Seba Aleidan | Software Designer B |
 
 ## Repository Structure
