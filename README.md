@@ -1,77 +1,99 @@
 # Aegis
 
-### AI-Based Deepfake Detection and Content Verification System
+### Real-Time Deepfake Detection & Content Authenticity Ledger
 
-CS383 - Software Engineering Group Project
+CS383 - Software Engineering Group Project  
+Qassim University - College of Computer  
+First Semester (1448/2026)
 
 ## Project Overview
 
-Aegis is a proposed software system designed to help
-users identify potentially manipulated digital content,
-including deepfake videos and AI-generated audio.
+Aegis is a proposed software system designed to help users identify potentially manipulated digital content, including deepfake videos and AI-generated audio.
 
-The system combines AI-based detection and cryptographic
-content verification to support digital trust and
-content authenticity.
+The system combines AI-based deepfake detection with cryptographic content source verification through a browser extension.
+
+Aegis aims to reduce the risks of misinformation, promote digital trust, and help users make informed decisions about digital content.
 
 ## Project Objectives
 
-- Detect potentially manipulated digital content.
-- Support content authenticity verification.
+- Detect suspicious indicators in video and audio content.
+- Support content source verification.
+- Alert users about potentially manipulated content.
 - Provide clear and understandable detection results.
-- Promote digital trust and user awareness.
 - Address security, privacy, and ethical considerations.
 
-## System Components
+## Software Process Model
+
+Incremental Development
+
+## System Architecture
+
+Client-Server Architecture
+
+### System Components
 
 - Browser Extension
 - Backend Server
-- Deepfake Detection Module
+- AI-Based Deepfake Detection Module
 - Cryptographic Ledger
 - Database
 
-## Team Responsibilities
+## Software Requirements
 
-| Member | Role |
-|---|---|
-| Member 1 | Requirements Engineer A |
-| Member 2 | Requirements Engineer B |
-| Member 3 | Software Designer A |
-| Member 4 | Software Designer B |
+| Requirement Type | Number |
+|---|---:|
+| Functional Requirements | 10 |
+| Non-Functional Requirements | 4 |
+| External Interface Requirements | 3 |
+| Total | 17 |
+
+## Team Members
+
+| Member | Name | Role |
+|---|---|---|
+| Member 1 | Ashkinaz Almushayti | Requirements Engineer A |
+| Member 2 | Reema Alkhowailed | Requirements Engineer B |
+| Member 3 | Norah Alomar | Software Designer A & GitHub Repository Manager |
+| Member 4 | Seba Aleidan | Software Designer B |
 
 ## Repository Structure
 
 | Directory | Description |
 |---|---|
-| [Project Management](./Project-Management) | Project planning and task allocation |
-| [Meetings](./Meetings) | Documentation of four team meetings |
-| [Ethics](./Ethics) | Software engineering ethical considerations |
-| [SRS](./SRS) | Software requirements specification |
-| [SDD](./SDD) | Software Design Document |
-| [Diagrams](./Diagrams) | System architecture and UML diagrams |
+| [Meetings](./Meetings) | Meeting agendas, minutes, task distribution, and progress reviews |
+| [SRS](./SRS) | Software requirements and ethical responsibilities |
+| [SDD](./SDD) | Software process model, system architecture, and software design |
+| [Diagrams](./Diagrams) | Editable and exported system architecture and UML diagrams |
 | [Presentation](./Presentation) | Project presentation materials |
+
+## Software Engineering Ethics and Responsibility
+
+| Ethical Responsibility | Responsible Member |
+|---|---|
+| Public Safety | Norah Alomar |
+| Privacy and Confidentiality | Ashkinaz Almushayti |
+| Fairness and Transparency | Reema Alkhowailed |
+| Professional Responsibility and Accountability | Seba Aleidan |
+
+The ethical responsibilities are addressed in the SRS.
 
 ## Project Deliverables
 
-- Project Management Documentation
 - Group Meeting Documentation
-- Software Engineering Ethics
-- Software Process Model
 - Software Requirements Specification (SRS)
+- Software Engineering Ethics and Responsibility
 - Software Design Document (SDD)
 - System Architecture and UML Diagrams
 - Final Project Presentation
 
 ## Collaboration
 
-Each team member is responsible for uploading,
-maintaining, and updating their assigned work
-using their personal GitHub account.
+The team collaborated through in-person meetings, Microsoft Teams, WhatsApp, and Telegram.
+
+GitHub is used to organize project documentation, manage updates, and track individual contributions.
 
 ## Academic Purpose
 
-This project is developed for educational purposes
-as part of the CS383 Software Engineering course.
+Aegis is an academic software engineering project developed as part of the CS383 Software Engineering course.
 
-The repository focuses on software engineering
-planning, requirements, design, and documentation.
+The project focuses on software planning, requirements engineering, system design, ethical responsibilities, and documentation rather than software implementation.
