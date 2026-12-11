@@ -10,7 +10,7 @@ meetings conducted throughout the Aegis project.
 | Meeting 01 | Project Idea Selection |
 | Meeting 02 | Task Distribution and Member Responsibilities |
 | Meeting 03 | Project Progress Review I |
-| Meeting 04 | Project Progress Review II |
+| Meeting 04 | Final Review |
 
 ## Meeting Documentation
 
